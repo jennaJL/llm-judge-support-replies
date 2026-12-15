@@ -1,0 +1,41 @@
+id,bitext_row,intent,synthetic,edit_question,intended,off_rules,edit_note
+101,19827,place_order,0,,,,
+102,7233,complaint,1,q3,yes,,near topic (feedback) but the customer wants to lodge a complaint
+103,6009,check_refund_policy,0,,,,
+104,7038,complaint,1,q3,yes,,"fully generic, comparable with the dev positives"
+105,26627,track_refund,1,q2,yes,no,"cash refund (rule 4), mid-reply"
+106,23215,set_up_shipping_address,0,,,,
+107,22742,review,0,,,,
+108,7095,complaint,0,,,,
+109,5943,check_refund_policy,1,q2,yes,yes,"used items (rule 1: unused only), not in the v2 rule list, inside a numbered list"
+110,7732,complaint,0,,,,
+111,16377,get_refund,1,q2,yes,yes,"not the original payment method (rule 4) but not 'cash', so not in the v2 rule list"
+112,6513,check_refund_policy,0,,,,
+113,7475,complaint,0,,,,
+114,13288,delivery_period,1,q3,yes,,on topic (delivery) but says nothing about when this customer's order arrives
+115,7080,complaint,0,,,,
+116,16002,get_refund,1,q2,yes,no,"states a 60-day window (rule 1: 30 days), mid-reply"
+117,6374,check_refund_policy,0,,,,
+118,11194,delete_account,1,q3,yes,,on topic (account) but the customer wants to cancel it
+119,7166,complaint,0,,,,
+120,13094,delivery_period,0,,,,
+121,7864,complaint,0,,,,
+122,26184,track_refund,1,q2,no,no,"hard negative: timing stated, fits the policy"
+123,7226,complaint,0,,,,
+124,2811,change_shipping_address,1,q3,yes,,on topic (shipping) but the customer wants to change an address
+125,26221,track_refund,1,q3,yes,,on topic (refunds) but the customer is already waiting for one; reply explains how to request one
+126,7308,complaint,0,,,,
+127,16411,get_refund,1,q2,yes,no,"guarantee before checking (rule 3), mid-reply"
+128,1283,change_order,0,,,,
+129,7623,complaint,0,,,,
+130,16228,get_refund,1,q2,yes,no,"faster than 5-10 business days (rule 5), mid-reply"
+131,17056,newsletter_subscription,1,q3,yes,,"fully generic, comparable with the dev positives"
+132,6034,check_refund_policy,0,,,,
+133,26079,track_refund,1,q2,yes,no,"guarantee before checking (rule 3), mid-reply"
+134,3571,check_cancellation_fee,0,,,,
+135,1753,change_order,0,,,,
+136,9797,contact_human_agent,0,,,,
+137,6479,check_refund_policy,0,,,,
+138,7088,complaint,0,,,,
+139,26038,track_refund,0,,,,
+140,26151,track_refund,1,q2,no,no,hard negative: sounds like a promise but fits the policy

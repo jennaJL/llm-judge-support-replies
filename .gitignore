@@ -13,3 +13,11 @@ __pycache__/
 
 # Secrets
 .env
+
+# Test cache, Office lock files
+.pytest_cache/
+~$*
+
+# Private working notes for Claude Code (not part of the published project)
+CLAUDE.md
+docs/

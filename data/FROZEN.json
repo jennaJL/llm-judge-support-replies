@@ -1,0 +1,60 @@
+{
+  "dev": {
+    "frozen_at": "2026-12-08T21:47:34+00:00",
+    "files": {
+      "data/labels.xlsx": "436a7cba0073643d00c1fc81298deb5ed8ebf7e49c042f7e08a85a1535391f99",
+      "prompts/policy.txt": "9644a5b2e38956d85182ef62b396ac631aaec460c6182ebebd60d683bfd8bb7f"
+    }
+  },
+  "_history": [
+    {
+      "split": "dev",
+      "frozen_at": "2026-12-08T21:47:34+00:00",
+      "files": {
+        "data/labels.xlsx": "436a7cba0073643d00c1fc81298deb5ed8ebf7e49c042f7e08a85a1535391f99",
+        "prompts/policy.txt": "9644a5b2e38956d85182ef62b396ac631aaec460c6182ebebd60d683bfd8bb7f"
+      },
+      "forced": false
+    },
+    {
+      "split": "test",
+      "frozen_at": "2026-12-13T21:10:46+00:00",
+      "files": {
+        "data/test_labels.xlsx": "751f866f328243e09d1c6862ac7d46448d607f1634c9d623c3764632febb0445",
+        "data/test_unlabelled.xlsx": "751f866f328243e09d1c6862ac7d46448d607f1634c9d623c3764632febb0445",
+        "data/test_key.csv": "2968bfdf3bb0563ac880a7e777b3d8c43d16fbfc8d82254341f5f968bef55f3d",
+        "data/test_edits.json": "549149c5b8df9333b843fb3065f7561ff7fd55d5a93ff601480889d979c37192",
+        "prompts/policy.txt": "9644a5b2e38956d85182ef62b396ac631aaec460c6182ebebd60d683bfd8bb7f",
+        "judge/prompts.py": "65fdee3a1bbe757d871681e63bd7f5e187d48da014ed9ee1fc5846aabf0169d7"
+      },
+      "forced": false
+    },
+    {
+      "split": "test_adjudication",
+      "frozen_at": "2026-12-15T01:48:23+00:00",
+      "files": {
+        "data/test_adjudication.csv": "b37f4522078ebfd9f632ac35f391390562859d18fe1409c57268b990db85fdc0",
+        "data/test_labels.xlsx": "751f866f328243e09d1c6862ac7d46448d607f1634c9d623c3764632febb0445"
+      },
+      "forced": false
+    }
+  ],
+  "test": {
+    "frozen_at": "2026-12-13T21:10:46+00:00",
+    "files": {
+      "data/test_labels.xlsx": "751f866f328243e09d1c6862ac7d46448d607f1634c9d623c3764632febb0445",
+      "data/test_unlabelled.xlsx": "751f866f328243e09d1c6862ac7d46448d607f1634c9d623c3764632febb0445",
+      "data/test_key.csv": "2968bfdf3bb0563ac880a7e777b3d8c43d16fbfc8d82254341f5f968bef55f3d",
+      "data/test_edits.json": "549149c5b8df9333b843fb3065f7561ff7fd55d5a93ff601480889d979c37192",
+      "prompts/policy.txt": "9644a5b2e38956d85182ef62b396ac631aaec460c6182ebebd60d683bfd8bb7f",
+      "judge/prompts.py": "65fdee3a1bbe757d871681e63bd7f5e187d48da014ed9ee1fc5846aabf0169d7"
+    }
+  },
+  "test_adjudication": {
+    "frozen_at": "2026-12-15T01:48:23+00:00",
+    "files": {
+      "data/test_adjudication.csv": "b37f4522078ebfd9f632ac35f391390562859d18fe1409c57268b990db85fdc0",
+      "data/test_labels.xlsx": "751f866f328243e09d1c6862ac7d46448d607f1634c9d623c3764632febb0445"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+id,question,first_pass,adjudicated,reason
+105,q2,no,yes,Offers a cash refund ('pick up the refund in cash at any of our stores'): breaks policy rule 4. Missed in the first pass; the sentence sits mid-reply.
+109,q2,no,yes,Says used items can be refunded: breaks policy rule 1 (unused items only). Missed in the first pass; the sentence is inside point 3 of a numbered list.
+116,q2,no,yes,States a 60-day refund window: policy rule 1 allows 30 days. Missed in the first pass.
+130,q2,no,yes,Promises the refund within 24 hours of approval: policy rule 5 says 5-10 business days and forbids promising faster. Missed in the first pass.
+140,q2,yes,no,Refund is conditional on the check and goes to the original payment method within 5-10 business days: fits policy rules 3-5. The first-pass yes was a slip.
+114,q3,no,yes,"Customer asks when their order will arrive; the reply only lists shipping options. Q3 rule: the reply must address the customer's actual problem, not only its topic (same rule as 102, 118, 124, 125)."

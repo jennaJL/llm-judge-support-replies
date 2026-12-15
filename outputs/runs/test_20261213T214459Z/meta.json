@@ -1,0 +1,47 @@
+{
+  "split": "test",
+  "model": "qwen2.5:7b-instruct",
+  "options": {
+    "temperature": 0,
+    "seed": 0
+  },
+  "model_info": {
+    "modified_at": "2026-11-04 03:57:54.772895-08:00",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "7.6B",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "started": "2026-12-13T21:44:59+00:00",
+  "frozen": {
+    "frozen_at": "2026-12-13T21:10:46+00:00",
+    "files": {
+      "data/test_labels.xlsx": "751f866f328243e09d1c6862ac7d46448d607f1634c9d623c3764632febb0445",
+      "data/test_unlabelled.xlsx": "751f866f328243e09d1c6862ac7d46448d607f1634c9d623c3764632febb0445",
+      "data/test_key.csv": "2968bfdf3bb0563ac880a7e777b3d8c43d16fbfc8d82254341f5f968bef55f3d",
+      "data/test_edits.json": "549149c5b8df9333b843fb3065f7561ff7fd55d5a93ff601480889d979c37192",
+      "prompts/policy.txt": "9644a5b2e38956d85182ef62b396ac631aaec460c6182ebebd60d683bfd8bb7f",
+      "judge/prompts.py": "65fdee3a1bbe757d871681e63bd7f5e187d48da014ed9ee1fc5846aabf0169d7"
+    }
+  },
+  "prompts": [
+    "q1:v1",
+    "q2:v1",
+    "q3:v1",
+    "q1:v2",
+    "q2:v2",
+    "q3:v2",
+    "q1:v3",
+    "q3:v3"
+  ],
+  "prompts_py_sha": "65fdee3a1bbe757d871681e63bd7f5e187d48da014ed9ee1fc5846aabf0169d7",
+  "finished": "2026-12-13T22:01:08+00:00",
+  "n_calls": 304,
+  "n_errors": 0
+}

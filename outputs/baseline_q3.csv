@@ -1,0 +1,4 @@
+question,version,n,real_yes,flagged,hits,false_alarms,missed,invalid,recall,recall_lo,recall_hi,precision,precision_lo,precision_hi,false_alarm_rate,far_lo,far_hi,mcc,mcc_lo,mcc_hi,mcc_boot_used,kappa_binary,kappa_3_labels
+q3,baseline (dev),50,6,7,6,1,0,0,1.0,0.541,1.0,0.857,0.421,0.996,0.023,0.001,0.12,0.915,0.711,1.0,1997,0.912,0.912
+q3,"baseline (test, first pass)",40,6,5,4,1,2,0,0.667,0.223,0.957,0.8,0.284,0.995,0.029,0.001,0.153,0.688,0.225,1.0,1995,0.684,0.684
+q3,"baseline (test, adjudicated)",40,7,5,5,0,2,0,0.714,0.29,0.963,1.0,0.478,1.0,0.0,0.0,0.106,0.821,0.546,1.0,1999,0.805,0.805

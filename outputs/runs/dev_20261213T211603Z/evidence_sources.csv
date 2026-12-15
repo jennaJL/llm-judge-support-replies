@@ -1,0 +1,9 @@
+question,version,(no field),customer,none,not_found,policy,prompt,reply,reply_stitched
+q1,v1,50,0,0,0,0,0,0,0
+q1,v2,0,0,10,1,0,0,39,0
+q1,v3,0,0,16,0,0,0,14,0
+q2,v1,50,0,0,0,0,0,0,0
+q2,v2,0,0,17,0,7,0,26,0
+q3,v1,50,0,0,0,0,0,0,0
+q3,v2,0,1,5,3,0,2,38,1
+q3,v3,0,11,4,5,0,13,17,0

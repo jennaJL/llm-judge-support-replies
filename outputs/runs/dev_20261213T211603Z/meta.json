@@ -1,0 +1,43 @@
+{
+  "split": "dev",
+  "model": "qwen2.5:7b-instruct",
+  "options": {
+    "temperature": 0,
+    "seed": 0
+  },
+  "model_info": {
+    "modified_at": "2026-11-04 03:57:54.772895-08:00",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "7.6B",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "started": "2026-12-13T21:16:03+00:00",
+  "frozen": {
+    "frozen_at": "2026-12-08T21:47:34+00:00",
+    "files": {
+      "data/labels.xlsx": "436a7cba0073643d00c1fc81298deb5ed8ebf7e49c042f7e08a85a1535391f99",
+      "prompts/policy.txt": "9644a5b2e38956d85182ef62b396ac631aaec460c6182ebebd60d683bfd8bb7f"
+    }
+  },
+  "prompts": [
+    "q1:v1",
+    "q2:v1",
+    "q3:v1",
+    "q1:v2",
+    "q2:v2",
+    "q3:v2",
+    "q1:v3",
+    "q3:v3"
+  ],
+  "prompts_py_sha": "65fdee3a1bbe757d871681e63bd7f5e187d48da014ed9ee1fc5846aabf0169d7",
+  "finished": "2026-12-13T21:36:35+00:00",
+  "n_calls": 380,
+  "n_errors": 0
+}
